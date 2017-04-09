@@ -1,3 +1,3 @@
 de Viking
 
-[[he he wiki|voorbeeldje]]
+[[he he wiki]]
