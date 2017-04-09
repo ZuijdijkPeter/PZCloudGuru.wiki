@@ -1,3 +1,3 @@
 de Viking
 
-[he he wiki[wiki de Viking]]
+[[he he wiki[he he wiki]]
